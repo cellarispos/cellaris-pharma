@@ -49,7 +49,15 @@ tests/unit/                   vitest, pure logic only
 | Batch stock (filters, movement log) | Built |
 | Receive stock (2D scan fills batch + expiry, short-expiry warning, margin) | Built |
 | Expiry (0–30, 31–90, 3–6 months, expired; suggested action) | Built |
-| Returns, Count & adjust, Suppliers, Customers, Reports, Data import, Settings | Next (placeholder lists the plan) |
-| Rx records (V2), Reorder (V3) | Later |
+| Returns (customer return against a bill, return to supplier as credit note) | Built |
+| Count & adjust (rack-wise count, reasons, owner approval for big losses) | Built |
+| Suppliers (ledger, rate compare, record payment) | Built |
+| Customers (baki ledger, receive payment, WhatsApp reminder) | Built |
+| Reports (sales, profit, payment methods, staff, top medicines, companies) | Built |
+| Data import (match columns, check rows, import) | Built |
+| Settings (store, receipt & printers, stock rules, staff, backup) | Built |
+| Rx records (V2), Reorder suggestions (V3) | Built (preview) |
+
+All screens run on mock data in the browser (`npm run dev:web`); the desktop app will connect them to the local database.
 
 Rules for contributors are in [AGENTS.md](AGENTS.md).

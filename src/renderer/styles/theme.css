@@ -230,3 +230,37 @@ a { color: var(--brand-ink); }
 .chart-tip strong { display: block; font-size: 13px; }
 
 @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+
+/* ---------- Bar list (reports) ---------- */
+.bar-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.bar-list-head { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; margin-bottom: 5px; }
+.bar-track { display: block; height: 8px; border-radius: 8px; background: #E6EFEC; overflow: hidden; }
+.bar-track > span { display: block; height: 100%; border-radius: 8px; background: var(--chart-line); }
+
+/* ---------- Master / detail (suppliers, customers) ---------- */
+.master-detail { display: grid; grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); gap: var(--space-4); align-items: start; }
+@media (max-width: 1180px) { .master-detail { grid-template-columns: 1fr; } }
+.pick-list { display: flex; flex-direction: column; }
+.pick-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 16px; border: 0; border-top: 1px solid var(--line-soft); background: var(--surface); cursor: pointer; text-align: left; width: 100%; }
+.pick-item:first-child { border-top: 0; }
+.pick-item:hover { background: var(--surface-mint); }
+.pick-item[aria-current="true"] { background: var(--brand-soft); box-shadow: inset 3px 0 0 var(--brand); }
+.pick-item small { display: block; font-size: 12px; color: var(--muted); }
+.stat-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat-tile { background: var(--bg); border-radius: 14px; padding: 10px 12px; }
+.stat-tile span { display: block; font-size: 12px; color: var(--muted-2); }
+.stat-tile strong { display: block; font-size: 20px; font-weight: 700; }
+.stat-tile.is-watch { background: var(--watch-bg); }
+.stat-tile.is-watch span, .stat-tile.is-watch strong { color: var(--watch-ink); }
+
+/* ---------- Steps (import) ---------- */
+.steps { display: flex; gap: 8px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+.steps li { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: 13px; color: var(--muted-2); }
+.steps li span { width: 24px; height: 24px; border-radius: 50%; background: var(--neutral-bg); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; }
+.steps li[aria-current="step"] { border-color: var(--brand); color: var(--brand-ink); font-weight: 600; }
+.steps li[aria-current="step"] span, .steps li.is-done span { background: var(--brand); color: #fff; }
+.drop-zone { border: 2px dashed var(--line-mint); border-radius: 18px; padding: 36px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; background: var(--surface-mint); }
+.check { width: 18px; height: 18px; accent-color: var(--brand); }
+.switch-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; border-top: 1px solid var(--line-soft); }
+.switch-row:first-child { border-top: 0; }
+.switch-row small { display: block; color: var(--muted); font-size: 12px; }
